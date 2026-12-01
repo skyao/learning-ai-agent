@@ -9,7 +9,7 @@ description: >
 
 **一句话主线：** 2025 年，控制循环从开发者自写的编排库，迁进可直接委派的运行时——Claude Code、云端 Codex、ChatGPT 里的 Deep Research / Agent 模式。推理模型（o3、GPT-5）把规划与工具选择训练进核心；模型仍不是 Agent。MCP 被跨厂商追认，A2A 给出 Agent↔Agent 接线，Skills 是运行时装载而不是 RPC。评测从 Verified 加硬到 Terminal-Bench / SWE-bench Pro，两套分数不可横比。年底出现转向：**云厂商开始把 Agent 运行时当作平台品类提供**（AWS AgentCore、阿里云 AgentRun），编码 Agent 的委派面进 Slack。11 月自托管「龙虾」仓库出现，舆论顶点在次年初。
 
-上一页：[2024](../../2024/overview/)。协议深挖：[MCP](/protocal/mcp/)、[A2A](/protocal/a2a/)、[Skills](/protocal/skills/)。
+上一页：[2024](../../2024/overview/)。协议深挖：[MCP](https://skyao.net/learning-ai-agent-protocol/mcp/)、[A2A](https://skyao.net/learning-ai-agent-protocol/a2a/)、[Skills](https://skyao.net/learning-ai-agent-protocol/skills/)。
 
 ## 和 LLM 的关系
 
@@ -33,14 +33,14 @@ description: >
 | 2025-03 | [Manus](../manus/) 等通用自主 Agent 爆红 | 产品 | 引爆 | 把「云端虚拟机里什么都干」送进大众视野（尤其中文互联网）。热度类似 2023 的 AutoGPT；热度 ≠ 完成率 |
 | 2025-03-11 | [OpenAI Agents SDK](../agents-sdk/) 与 Responses API | 框架 | 工程化 | 厂商把单/多 Agent 编排、内置工具、tracing 收成开源积木。改进 2024 年的 Swarm；仍是库，不是托管运行时 |
 | 2025-03–04 | [OpenAI / Google 等宣布支持 MCP](../mcp-adoption/) | 协议 | 标准 | MCP 从「Anthropic 的协议」变成跨厂商插槽。这才是 2024-11 那篇规范的后世重要性落地——当时热度 ≠ 这一刻。接线，不是循环 |
-| 2025-04-09 | [A2A](../a2a/)（Google） | 协议 | 标准 | Agent ↔ Agent 的开放协议，明确写成 MCP 的互补：MCP 接工具，A2A 接其他 Agent。生态仍早期。站点说明见 [什么是 A2A](/protocal/a2a/introduction/what-is-a2a-agent-to-agent-protocol/) |
+| 2025-04-09 | [A2A](../a2a/)（Google） | 协议 | 标准 | Agent ↔ Agent 的开放协议，明确写成 MCP 的互补：MCP 接工具，A2A 接其他 Agent。生态仍早期。站点说明见 [什么是 A2A](https://skyao.net/learning-ai-agent-protocol/a2a/introduction/what-is-a2a-agent-to-agent-protocol/) |
 | 2025-05 | [OpenAI Codex](../openai-codex/) 云端软件工程 Agent | 产品 | 工程化 | 每任务一个云沙箱、可并行、可开 PR。与 2021 年那个 Codex **模型**同名不同物。CLI 与云端运行时成对出现 |
 | 2025-05-19 | [Terminal-Bench](../terminal-bench/) | 评测 | 首证、标准 | 真实 Docker 里的命令行任务，断言最终环境状态。给 Claude Code / Codex CLI 一条与 SWE-bench 不同的尺子 |
 | 2025 年中 | [Cursor Agent、Copilot Agent Mode、Gemini CLI](../ide-agents/) 等同场 | 产品 | 引爆 | 「在编辑器/终端里委派」成为默认开发体验。人在环路仍然是主路径，全自主是选项。弱自主仍满足定义 |
 | 2025-07 | Operator 并入 [ChatGPT agent](../chatgpt-agent/) | 产品 | — | 浏览执行和研究开始收进同一个产品入口，而不是独立网站 |
 | 2025-08-07 | [GPT-5](../gpt-5/) | 模型 | — | 快答 + 思考 + 路由收成默认系统。SWE-bench Verified 厂商自报 74.9%。本身不是 Agent |
 | 2025-09-19 | [SWE-bench Pro](../swe-bench-pro/) | 评测 | 标准、警示 | 更长、抗污染的仓库题。GPT-5 在统一脚手架上约 23%——Verified 七成与 Pro 两成不可横比：谓词变硬，完成率塌缩 |
-| 2025-10 | [Agent Skills](../agent-skills/) | 协议 | 工程化 | 用文件夹打包流程、脚本、领域知识，运行时动态加载。通用核心靠 Skills 变专用，而不靠再训练。不是 RPC。原文见 [为智能体配备 Agent Skills](/protocal/skills/posts/equipping-agents-for-the-real-world-with-agent-skills/) |
+| 2025-10 | [Agent Skills](../agent-skills/) | 协议 | 工程化 | 用文件夹打包流程、脚本、领域知识，运行时动态加载。通用核心靠 Skills 变专用，而不靠再训练。不是 RPC。原文见 [为智能体配备 Agent Skills](https://skyao.net/learning-ai-agent-protocol/skills/posts/equipping-agents-for-the-real-world-with-agent-skills/) |
 | 2025-11-24 | [OpenClaw / Clawdbot（龙虾）](../openclaw/) | 产品 | 引爆 | 自托管 Gateway：聊天软件指挥你自己的机器。仓库在 2025 年出现；**现象级爆红在 2026-01**，见 [OpenClaw 爆红](../../2026/openclaw/) |
 | 2025-12-02 | [AWS AgentCore](../aws-agentcore/)（re:Invent） | 产品 | 工程化 | 推理模型循环之外的一层：策略在工具调用到达系统前拦截并裁决，评估按真实运行行为打分。当时均为 Preview，2026-03 才 GA |
 | 2025-12-08 | [Claude Code in Slack](../claude-code-slack/) | 产品 | — | 委派面从终端搬进聊天流：@Claude 建会话、按频道上下文自动选仓、线程回帖给 PR 直链。执行面未变，是 2026 Claude Tag 的前身 |

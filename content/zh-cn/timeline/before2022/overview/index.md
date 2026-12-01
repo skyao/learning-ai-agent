@@ -32,7 +32,7 @@ description: >
 | 时间 | 事件 | 分类 | 标签 | 为什么记录 |
 | --- | --- | --- | --- | --- |
 | 1971 | [STRIPS](../early-concepts/strips/)（Fikes & Nilsson） | 论文 | 首证 | 把世界写成谓词，用算子搜出计划。它给每个动作附效果清单，规划器因此能在动手之前推演 |
-| 1980 | [Contract Net Protocol](../early-concepts/contract-net/)（Smith） | 协议 | 首证 | 任务招标、投标、授予：多 Agent 分工的早期协议。它与 [A2A](/protocal/a2a/) 处理同一类问题：独立的 Agent 之间如何连接 |
+| 1980 | [Contract Net Protocol](../early-concepts/contract-net/)（Smith） | 协议 | 首证 | 任务招标、投标、授予：多 Agent 分工的早期协议。它与 [A2A](https://skyao.net/learning-ai-agent-protocol/a2a/) 处理同一类问题：独立的 Agent 之间如何连接 |
 | 1986 | [Brooks 包容架构](../early-concepts/subsumption/) | 论文 | 首证、范式更替 | 按对外行为分层的机器人控制：高层抑制下层。它改写了「智能系统按功能还是按行为分解」这条前提 |
 | 1991 | [BDI](../early-concepts/bdi/)（Rao & Georgeff） | 论文 | 首证 | 用信念、愿望、意图描述理性 Agent。今日的 goal、plan、memory 是这套词汇的通俗版，实现已换 |
 | 1995 | [Wooldridge & Jennings](../early-concepts/wooldridge-jennings/), *Intelligent Agents: Theory and Practice* | 论文 | — | 把 Agent 研究分为理论、架构、语言三块，给出弱四条口径。本站的栏目分工与之对应 |

@@ -66,7 +66,7 @@ Agent 史 ≠ LLM 史。核心（指令、思维链、窗口、视觉、测试�
 | --- | --- |
 | [资料](/data/) | 论文、博文、产品文档原件 |
 | [Agents](/agents/) | 运行时与产品深挖 |
-| [协议](/protocal/) | Function Calling、MCP、A2A、Skills 规范
+| [协议](https://skyao.net/learning-ai-agent-protocol/) | Function Calling、MCP、A2A、Skills 规范
 | [基础设施](/infra/) | 沙箱、记忆、工具、浏览器 |
 | [定义](/definition/) | 四要素与边界；[四要素视角](/definition/history/) 与年份页互补 |
 

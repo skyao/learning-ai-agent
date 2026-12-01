@@ -9,7 +9,7 @@ description: >
 
 本页转述 **2025-10-16 博文当时写了什么**。12 月「开放标准」更新可一笔带过，不把后来所有生态写成当天。
 
-主要出处：Anthropic，2025-10-16，[Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)。本页不复制全文。中英对照见本站 [该文](/protocal/skills/posts/equipping-agents-for-the-real-world-with-agent-skills/)。
+主要出处：Anthropic，2025-10-16，[Equipping agents for the real world with Agent Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)。本页不复制全文。中英对照见本站 [该文](https://skyao.net/learning-ai-agent-protocol/skills/posts/equipping-agents-for-the-real-world-with-agent-skills/)。
 
 ---
 

@@ -9,7 +9,7 @@ description: >
 
 **一句话主线：** 2024 年，编码循环第一次接到独立于演示的完成谓词。SWE-bench Verified 成为默认基准；Devin 把「AI 软件工程师」做成品类口号；Computer Use 把观察换成像素、动作换成键鼠；MCP 在 11 月给出模型↔工具/数据的开放接线。热度集中在产品与基准；MCP 当年几乎无人采用，2025 年才被追认为工具层拐点。
 
-上一页：[2023](../../2023/overview/)。总弧线见 [概述](../../overview/)。协议深挖见 [MCP](/protocal/mcp/)。
+上一页：[2023](../../2023/overview/)。总弧线见 [概述](../../overview/)。协议深挖见 [MCP](https://skyao.net/learning-ai-agent-protocol/mcp/)。
 
 ## 和 LLM 的关系
 

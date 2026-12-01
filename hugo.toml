@@ -181,3 +181,10 @@ svg_image_url = "https://www.plantuml.com/plantuml/svg/"
   [[module.imports]]
     path = "github.com/google/docsy"
     disable = false
+
+# 协议内容已拆分为独立笔记
+[[menu.main]]
+  name = "协议"
+  weight = 30
+  url = "https://skyao.net/learning-ai-agent-protocol/"
+  pre = "<i class='fas fa-paper-plane'></i>"

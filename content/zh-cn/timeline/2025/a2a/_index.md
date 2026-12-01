@@ -15,4 +15,4 @@ Google Cloud Next，2025-04-09。Agent2Agent（A2A）开放协议，五十余家
 1. [材料](./source/) — 按当时博文转述：互补 MCP、能力发现、企业场景。
 2. [讲解](./explanation/) — 发布 ≠ 生态长成。互补 MCP；对照前传 FIPA。
 
-当时公告：[Announcing the Agent2Agent Protocol (A2A)](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)。站点说明：[什么是 A2A](/protocal/a2a/introduction/what-is-a2a-agent-to-agent-protocol/)。
+当时公告：[Announcing the Agent2Agent Protocol (A2A)](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)。站点说明：[什么是 A2A](https://skyao.net/learning-ai-agent-protocol/a2a/introduction/what-is-a2a-agent-to-agent-protocol/)。

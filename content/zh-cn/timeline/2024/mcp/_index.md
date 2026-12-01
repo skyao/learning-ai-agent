@@ -15,4 +15,4 @@ Anthropic，2024-11-25。开源 MCP：规范、SDK、Claude Desktop 本地 serve
 1. [材料](./source/) — 按当时公告转述：三件套、预置 server、当时可用范围。
 2. [讲解](./explanation/) — 工具总线不管循环、不管停机；统一是 2025 的事。
 
-当时公告：[Introducing the Model Context Protocol](https://www.anthropic.com/news/model-context-protocol)。协议深挖见 [MCP](/protocal/mcp/)。
+当时公告：[Introducing the Model Context Protocol](https://www.anthropic.com/news/model-context-protocol)。协议深挖见 [MCP](https://skyao.net/learning-ai-agent-protocol/mcp/)。
